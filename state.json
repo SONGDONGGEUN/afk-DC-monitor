@@ -4,7 +4,7 @@
   },
   "naver": {
     "1": {
-      "last_seen_id": 48695
+      "last_seen_id": 48701
     },
     "17": {
       "last_seen_id": 48700
@@ -19,6 +19,6 @@
       "last_seen_id": 48622
     }
   },
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "naver_cookie_alert_sent": false
 }
